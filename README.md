@@ -1,7 +1,5 @@
 # Softmax-Load-Balancing-Simulation
 
-# Agentic Load Balancing Simulation 🚀
-
 Bu proje, Dağıtık Sistemler dersi kapsamında, zamanla değişen (non-stationary) ve gürültülü (noisy) performans gösteren sunucular (server) arasında gecikmeyi (latency) minimize etmek amacıyla geliştirilmiş bir **istemci-taraflı yük dengeleyici (client-side load balancer)** simülasyonudur.
 
 Proje, geleneksel yöntemler yerine **"Agentic Kodlama"** (Büyük Dil Modelleri ile orkestrasyon) prensipleri benimsenerek modüler bir mimaride sıfırdan inşa edilmiştir.
